@@ -1,0 +1,235 @@
+# ChemicalName,ChemicalID,CasRN,DiseaseName,DiseaseID,DirectEvidence,PubMedIDs,SMILES
+Octreotide,D015282,83150-76-9,"Adenoma, Islet Cell",MESH:D007516,therapeutic,9024721,CC(C1C(=O)NC(CSSCC(C(=O)NC(C(=O)NC(C(=O)NC(C(=O)N1)CCCCN)CC2=CNC3=CC=CC=C32)CC4=CC=CC=C4)NC(=O)C(CC5=CC=CC=C5)N)C(=O)NC(CO)C(C)O)O
+Ceftriaxone,D002443,73384-59-5,Borrelia Infections,MESH:D001899,therapeutic,8877079,CN1C(=NC(=O)C(=O)N1)SCC2=C(N3C(C(C3=O)NC(=O)C(=NOC)C4=CSC(=N4)N)SC2)C(=O)O
+Cyproheptadine,D003533,129-03-3,Nelson Syndrome,MESH:D009347,therapeutic,6243392,CN1CCC(=C2C3=CC=CC=C3C=CC4=CC=CC=C42)CC1
+Midodrine,D008879,42794-76-3,"Urinary Incontinence, Stress",MESH:D014550,therapeutic,9745973,COC1=CC(=C(C=C1)OC)C(CNC(=O)CN)O
+Praziquantel,D011223,55268-74-1,Diphyllobothriasis,MESH:D004169,therapeutic,7330947,C1CCC(CC1)C(=O)N2CC3C4=CC=CC=C4CCN3C(=O)C2
+Procaine,D011343,59-46-1,Dyspareunia,MESH:D004414,therapeutic,8072075,CCN(CC)CCOC(=O)C1=CC=C(C=C1)N
+paregoric,C017652,8029-99-0,Neonatal Abstinence Syndrome,MESH:D009357,therapeutic,4275009,
+chloramphenicol succinate,C026016,3544-94-3,Central Nervous System Infections,MESH:D002494,therapeutic,2793954,C1=CC(=CC=C1C(C(COC(=O)CCC(=O)O)NC(=O)C(Cl)Cl)O)[N+](=O)[O-]
+Sumatriptan,D018170,103628-46-2,"Headache Disorders, Secondary",MESH:D051271,therapeutic,10849037|11279924,CNS(=O)(=O)CC1=CC2=C(C=C1)NC=C2CCN(C)C
+Trimethadione,D014293,127-48-0,Calculi,MESH:D002137,therapeutic,7827299,CC1(C(=O)N(C(=O)O1)C)C
+thiopropazate,C100194,84-06-0,Neurotic Disorders,MESH:D009497,therapeutic,13883575,CC(=O)OCCN1CCN(CC1)CCCN2C3=CC=CC=C3SC4=C2C=C(C=C4)Cl
+Cefamandole,D002435,34444-01-4,"Genital Diseases, Female",MESH:D005831,therapeutic,7010540,CN1C(=NN=N1)SCC2=C(N3C(C(C3=O)NC(=O)C(C4=CC=CC=C4)O)SC2)C(=O)O
+Vitamin K 1,D010837,84-80-0,Nephrolithiasis,MESH:D053040,therapeutic,31639794,CC1=C(C(=O)C2=CC=CC=C2C1=O)CC=C(C)CCCC(C)CCCC(C)CCCC(C)C
+tribendimidine,C056017,115103-15-6,Hookworm Infections,MESH:D006725,therapeutic,30007544,CC(=NC1=CC=C(C=C1)N=CC2=CC=C(C=C2)C=NC3=CC=C(C=C3)N=C(C)N(C)C)N(C)C
+Diflunisal,D004061,22494-42-4,"Amyloid Neuropathies, Familial",MESH:D028227,therapeutic,20030258|25595224,C1=CC(=C(C=C1C2=C(C=C(C=C2)F)F)C(=O)O)O
+Cefazolin,D002437,25953-19-9,Salpingitis,MESH:D012488,therapeutic,6124751,CC1=NN=C(S1)SCC2=C(N3C(C(C3=O)NC(=O)CN4C=NN=N4)SC2)C(=O)O
+Zalcitabine,D016047,7481-89-2,AIDS-Related Complex,MESH:D000386,therapeutic,2558314|8094279|8382349,C1CC(OC1CO)N2C=CC(=NC2=O)N
+Ciprofloxacin,D002939,85721-33-1,Enterobacteriaceae Infections,MESH:D004756,therapeutic,7596948,C1CC1N2C=C(C(=O)C3=CC(=C(C=C32)N4CCNCC4)F)C(=O)O
+Cefaclor,D002433,53994-73-3,Pleuropneumonia,MESH:D011001,therapeutic,6887302,C1C(=C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)N)C(=O)O)Cl
+versicolin,C003761,4389-44-0,Trichophyton infection,MESH:C569516,therapeutic,931794,CC1=C(C=CC(=C1O)O)O
+acetiromate,C002002,2260/8/4,Xanthomatosis,MESH:D014973,therapeutic,4142437,
+trichostatin A,C012589,58880-19-6,Endocrine Gland Neoplasms,MESH:D004701,therapeutic,19294695,CC(C=C(C)C=CC(=O)NO)C(=O)C1=CC=C(C=C1)N(C)C
+Amiodarone,D000638,1951-25-3,Short QT Syndrome 1,MESH:C566506,therapeutic,18724381,CCCCC1=C(C2=CC=CC=C2O1)C(=O)C3=CC(=C(C(=C3)I)OCCN(CC)CC)I
+Sulfadiazine,D013411,68-35-9,Chorioretinitis,MESH:D002825,therapeutic,1776146,C1=CN=C(N=C1)NS(=O)(=O)C2=CC=C(C=C2)N
+Ephedrine,D004809,299-42-3,"Tachycardia, Sinus",MESH:D013616,therapeutic,3985392,CC(C(C1=CC=CC=C1)O)NC
+Piperonyl Butoxide,D010882,1951/3/6,Musculoskeletal Abnormalities,MESH:D009139,therapeutic,19851987,
+Carmustine,D002330,154-93-8,Gliosarcoma,MESH:D018316,therapeutic,15133626|15197484|16533777|20173548,C(CCl)NC(=O)N(CCCl)N=O
+Terbutaline,D013726,23031-25-6,Fetal Distress,MESH:D005316,therapeutic,7943823,CC(C)(C)NCC(C1=CC(=CC(=C1)O)O)O
+Vindesine,D014751,53643-48-4,Bronchial Neoplasms,MESH:D001984,therapeutic,2053780,CCC1(CC2CC(C3=C(CCN(C2)C1)C4=CC=CC=C4N3)(C5=C(C=C6C(=C5)C78CCN9C7C(C=CC9)(C(C(C8N6C)(C(=O)N)O)O)CC)OC)C(=O)OC)O
+Bupranolol,D002046,23284-25-5,Neurotic Disorders,MESH:D009497,therapeutic,6359726,CC1=CC(=C(C=C1)Cl)OCC(CNC(C)(C)C)O.Cl
+Enbucrilate,D004659,6606-65-1,Intracranial Arteriovenous Malformations,MESH:D002538,therapeutic,10201317,CCCCOC(=O)C(=C)C#N
+Medroxyprogesterone,D008525,520-85-4,"Abortion, Threatened",MESH:D000033,therapeutic,1873679,CC1CC2C(CCC3(C2CCC3(C(=O)C)O)C)C4(C1=CC(=O)CC4)C
+Cytarabine,D003561,147-94-4,Facial Paralysis,MESH:D005158,therapeutic,8847803,C1=CN(C(=O)N=C1N)C2C(C(C(O2)CO)O)O
+Tramadol,D014147,27203-92-5,"Lymphoma, B-Cell, Marginal Zone",MESH:D018442,therapeutic,17475611,CN(C)CC1CCCCC1(C2=CC(=CC=C2)OC)O
+cobaltous chloride,C018021,7646-79-9,Hyperventilation,MESH:D006985,therapeutic,39615733,[Cl-].[Cl-].[Co+2]
+Castor Oil,D002368,8001-79-4,Pressure Ulcer,MESH:D003668,therapeutic,15931146,
+Lithium Carbonate,D016651,554-13-2,Felty Syndrome,MESH:D005258,therapeutic,7457648,[Li+].[Li+].C(=O)([O-])[O-]
+Methylprednisolone Hemisuccinate,D008776,2921-57-5,Chills,MESH:D023341,therapeutic,12921496,CC1CC2C3CCC(C3(CC(C2C4(C1=CC(=O)C=C4)C)O)C)(C(=O)COC(=O)CCC(=O)O)O
+asperuloside,C077956,14259-45-1,Bone Marrow Failure Disorders,MESH:D000080983,therapeutic,38348709,CC(=O)OCC1=CC2C3C1C(OC=C3C(=O)O2)OC4C(C(C(C(O4)CO)O)O)O
+dipivefrin,C015173,52365-63-6,Exfoliation Syndrome,MESH:D017889,therapeutic,6639507,CC(C)(C)C(=O)OC1=C(C=C(C=C1)C(CNC)O)OC(=O)C(C)(C)C
+Pyrantel Pamoate,D011716,22204-24-6,Enterobiasis,MESH:D017229,therapeutic,20307935,CN1CCCN=C1C=CC2=CC=CS2.C1=CC=C2C(=C1)C=C(C(=C2CC3=C(C(=CC4=CC=CC=C43)C(=O)O)O)O)C(=O)O
+Nitrazepam,D009567,146-22-5,"Seizures, Febrile",MESH:D003294,therapeutic,6467089,C1C(=O)NC2=C(C=C(C=C2)[N+](=O)[O-])C(=N1)C3=CC=CC=C3
+Nitroglycerin,D005996,55-63-0,Choroid Diseases,MESH:D015862,therapeutic,12055481,C(C(CO[N+](=O)[O-])O[N+](=O)[O-])O[N+](=O)[O-]
+Cephalexin,D002506,15686-71-2,Paronychia,MESH:D010304,therapeutic,17046524,CC1=C(N2C(C(C2=O)NC(=O)C(C3=CC=CC=C3)N)SC1)C(=O)O
+Edetic Acid,D004492,60-00-4,Hypermanganesemia with Dystonia Polycythemia and Cirrhosis,MESH:C548016,therapeutic,22341971|22926781,C(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O
+Amphotericin B,D000666,1397-89-3,Central Nervous System Infections,MESH:D002494,therapeutic,7792710,CC1C=CC=CC=CC=CC=CC=CC=CC(CC2C(C(CC(O2)(CC(CC(C(CCC(CC(CC(=O)OC(C(C1O)C)C)O)O)O)O)O)O)O)C(=O)O)OC3C(C(C(C(O3)C)O)N)O
+Diethylcarbamazine,D004049,90-89-1,"Elephantiasis, Filarial",MESH:D004605,therapeutic,20362029|21537687|31557154,CCN(CC)C(=O)N1CCN(CC1)C
+Peruvian balsam,C025080,8007-00-9,Pressure Ulcer,MESH:D003668,therapeutic,15931146,
+cefbuperazone,C035978,76610-84-9,Bordetella Infections,MESH:D001885,therapeutic,6308296,CCN1CCN(C(=O)C1=O)C(=O)NC(C(C)O)C(=O)NC2(C3N(C2=O)C(=C(CS3)CSC4=NN=NN4C)C(=O)O)OC
+metylperon,C008522,3575-80-2,"Cardiac Complexes, Premature",MESH:D005117,therapeutic,2726785,CC1CCN(CC1)CCCC(=O)C2=CC=C(C=C2)F
+Thiotepa,D013852,52-24-4,"Neuroectodermal Tumors, Primitive",MESH:D018242,therapeutic,17904307,C1CN1P(=S)(N2CC2)N3CC3
+Albendazole,D015766,54965-21-8,"Echinococcosis, Hepatic",MESH:D004444,therapeutic,9838237,CCCSC1=CC2=C(C=C1)N=C(N2)NC(=O)OC
+Fluspirilene,D005484,1841-19-6,Hypochondriasis,MESH:D006998,therapeutic,7211423,C1CN(CCC12C(=O)NCN2C3=CC=CC=C3)CCCC(C4=CC=C(C=C4)F)C5=CC=C(C=C5)F
+Nalidixic Acid,D009268,389-08-2,Dysentery,MESH:D004403,therapeutic,10063299,CCN1C=C(C(=O)C2=C1N=C(C=C2)C)C(=O)O
+1-(5-bromofur-2-il)-2-bromo-2-nitroethene,C106444,35950-55-1,Bacterial Infections and Mycoses,MESH:D001423,therapeutic,10221421,C1=C(OC(=C1)Br)C=C([N+](=O)[O-])Br
+Alitretinoin,D000077556,5300/3/8,"Keratosis, Seborrheic",MESH:D017492,therapeutic,16144296,
+"Trimethoprim, Sulfamethoxazole Drug Combination",D015662,8064-90-2,Dysuria,MESH:D053159,therapeutic,80611,CC1=CC(=NO1)NS(=O)(=O)C2=CC=C(C=C2)N.COC1=CC(=CC(=C1OC)OC)CC2=CN=C(N=C2N)N
+Pantoprazole,D000077402,102625-70-7,"Lymphoma, B-Cell, Marginal Zone",MESH:D018442,therapeutic,17475611,COC1=C(C(=NC=C1)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC(F)F)OC
+Busulfan,D002066,55-98-1,"Leukemia, Myeloid, Chronic, Atypical, BCR-ABL Negative",MESH:D054438,therapeutic,1349249,CS(=O)(=O)OCCCCOS(=O)(=O)C
+Flutamide,D005485,13311-84-7,Hair Diseases,MESH:D006201,therapeutic,12962443,CC(C)C(=O)NC1=CC(=C(C=C1)[N+](=O)[O-])C(F)(F)F
+Ganciclovir,D015774,82410-32-0,"Retinal Necrosis Syndrome, Acute",MESH:D015882,therapeutic,17406046,C1=NC2=C(N1COC(CO)CO)N=C(NC2=O)N
+cinnabarin,C481268,146-90-7,Rabies,MESH:D011818,therapeutic,14595589,C1=CC(=C2C(=C1)OC3=CC(=O)C(=C(C3=N2)C(=O)O)N)CO
+Pamidronate,D000077268,40391-99-9,Hyperphosphatemia,MESH:D054559,therapeutic,10490077,C(CN)C(O)(P(=O)(O)O)P(=O)(O)O
+Thioridazine,D013881,50-52-2,Athetosis,MESH:D001264,therapeutic,12739384,CN1CCCCC1CCN2C3=CC=CC=C3SC4=C2C=C(C=C4)SC
+Sodium Bicarbonate,D017693,144-55-8,Acid-Base Imbalance,MESH:D000137,therapeutic,10452435,C(=O)(O)[O-].[Na+]
+Temozolomide,D000077204,85622-93-1,Gliosarcoma,MESH:D018316,therapeutic,20173548,CN1C(=O)N2C=NC(=C2N=N1)C(=O)N
+Amantadine,D000547,768-94-5,Gambling,MESH:D005715,therapeutic,21154480,C1C2CC3CC1CC(C2)(C3)N
+perilla seed oil,C058216,68132-21-8,Prostatic Intraepithelial Neoplasia,MESH:D019048,therapeutic,11676852,
+Imiquimod,D000077271,99011-02-6,"Granuloma, Pyogenic",MESH:D017789,therapeutic,16302556,CC(C)CN1C=NC2=C1C3=CC=CC=C3N=C2N
+Econazole,D004464,27220-47-9,Piedra,MESH:D010854,therapeutic,14982118,C1=CC(=CC=C1COC(CN2C=CN=C2)C3=C(C=C(C=C3)Cl)Cl)Cl
+Azacitidine,D001374,320-67-2,"Leukemia, Myelomonocytic, Juvenile",MESH:D054429,therapeutic,19299654,C1=NC(=NC(=O)N1C2C(C(C(O2)CO)O)O)N
+Testosterone Propionate,D043343,57-85-2,Cryptorchidism,MESH:D003456,therapeutic,48615,CCC(=O)OC1CCC2C1(CCC3C2CCC4=CC(=O)CCC34C)C
+Thyroxine,D013974,7488-70-2,Carpal Tunnel Syndrome,MESH:D002349,therapeutic,3779311,C1=C(C=C(C(=C1I)OC2=CC(=C(C(=C2)I)O)I)I)CC(C(=O)O)N
+Zidovudine,D015215,30516-87-1,AIDS Dementia Complex,MESH:D015526,therapeutic,1362818|2510843,CC1=CN(C(=O)NC1=O)C2CC(C(O2)CO)N=[N+]=[N-]
+Papaverine,D010208,58-74-2,Cerebral Arterial Diseases,MESH:D002539,therapeutic,9726476,COC1=C(C=C(C=C1)CC2=NC=CC3=CC(=C(C=C32)OC)OC)OC
+Isosorbide Dinitrate,D007548,87-33-2,Esophageal and Gastric Varices,MESH:D004932,therapeutic,1821463|8711338,C1C(C2C(O1)C(CO2)O[N+](=O)[O-])O[N+](=O)[O-]
+Ofloxacin,D015242,82419-36-1,Pyuria,MESH:D011776,therapeutic,3481333,CC1COC2=C3N1C=C(C(=O)C3=CC(=C2N4CCN(CC4)C)F)C(=O)O
+alpha-Tocopherol,D024502,1959/2/9,Body Weight Changes,MESH:D001836,therapeutic,23633841,
+Benztropine,D001590,86-13-5,Dystonic Disorders,MESH:D020821,therapeutic,18305296|7242608,CN1C2CCC1CC(C2)OC(C3=CC=CC=C3)C4=CC=CC=C4
+Chlorprothixene,D002749,113-59-7,Mycoplasma Infections,MESH:D009175,therapeutic,10773494,CN(C)CCC=C1C2=CC=CC=C2SC3=C1C=C(C=C3)Cl
+Vasopressins,D014667,11000-17-2,Vasoplegia,MESH:D056987,therapeutic,15745296,
+Valacyclovir,D000077483,124832-27-5,Herpes Labialis,MESH:D006560,therapeutic,17668537,CC(C)C(C(=O)OCCOCN1C=NC2=C1N=C(NC2=O)N)N.Cl
+Vitamin B 12,D014805,68-19-9,"Brain Damage, Chronic",MESH:D001925,therapeutic,23690582,CC1=CC2=C(C=C1C)N(C=N2)C3C(C(C(O3)CO)OP(=O)([O-])OC(C)CNC(=O)CCC4(C(C5C6(C(C(C(=N6)C(=C7C(C(C(=N7)C=C8C(C(C(=N8)C(=C4[N-]5)C)CCC(=O)N)(C)C)CCC(=O)N)(C)CC(=O)N)C)CCC(=O)N)(C)CC(=O)N)C)CC(=O)N)C)O.[C-]#N.[Co+3]
+Butylated Hydroxyanisole,D002083,25013-16-5,"Liver Diseases, Parasitic",MESH:D008109,therapeutic,3005948,CC(C)(C)C1=C(C=CC(=C1)OC)O
+Diazepam,D003975,439-14-5,Alcohol Withdrawal Delirium,MESH:D000430,therapeutic,4075534|5791061,CN1C(=O)CN=C(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3
+Aluminum Hydroxide,D000536,21645-51-2,Hyperphosphatemia,MESH:D054559,therapeutic,2027271,[OH-].[OH-].[OH-].[Al+3]
+alfacalcidol,C008088,41294-56-8,Hypoparathyroidism familial isolated,MESH:C537156,therapeutic,20119591,CC(C)CCCC(C)C1CCC2C1(CCCC2=CC=C3CC(CC(C3=C)O)O)C
+Carbenicillin,D002228,4697-36-3,Otitis Externa,MESH:D010032,therapeutic,6176609,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)C(=O)O)C(=O)O)C
+Norethindrone Acetate,D000077563,38673-38-0,Dysuria,MESH:D053159,therapeutic,10340283,CC(=O)OC1(CCC2C1(CCC3C2CCC4=CC(=O)CCC34)C)C#C
+Mephobarbital,D008618,115-38-8,"Seizures, Febrile",MESH:D003294,therapeutic,4987393,CCC1(C(=O)NC(=O)N(C1=O)C)C2=CC=CC=C2
+Amlodipine,D017311,88150-42-9,"Urinary Incontinence, Stress",MESH:D014550,therapeutic,9572189,CCOC(=O)C1=C(NC(=C(C1C2=CC=CC=C2Cl)C(=O)OC)C)COCCN
+Chlorhexidine,D002710,55-56-1,Acanthamoeba Keratitis,MESH:D015823,therapeutic,17592327|19176099,C1=CC(=CC=C1NC(=NC(=NCCCCCCN=C(N)N=C(N)NC2=CC=C(C=C2)Cl)N)N)Cl
+Pentostatin,D015649,53910-25-1,"Leukemia, Hairy Cell",MESH:D007943,therapeutic,14733874,C1C(C(OC1N2C=NC3=C2NC=NCC3O)CO)O
+Fluconazole,D015725,86386-73-4,"Candidiasis, Cutaneous",MESH:D002179,therapeutic,9762826,C1=CC(=C(C=C1F)F)C(CN2C=NC=N2)(CN3C=NC=N3)O
+Pilocarpine,D010862,92-13-7,Exfoliation Syndrome,MESH:D017889,therapeutic,3321877,CCC1C(COC1=O)CC2=CN=CN2C
+Clopenthixol,D003006,982-24-1,Mycoplasma Infections,MESH:D009175,therapeutic,10773494,C1CN(CCN1CCC=C2C3=CC=CC=C3SC4=C2C=C(C=C4)Cl)CCO
+Warfarin,D014859,81-81-2,Intracranial Embolism and Thrombosis,MESH:D002542,therapeutic,2396277,CC(=O)CC(C1=CC=CC=C1)C2=C(C3=CC=CC=C3OC2=O)O
+Pindolol,D010869,13523-86-9,Psychophysiologic Disorders,MESH:D011602,therapeutic,16415721,CC(C)NCC(COC1=CC=CC2=C1C=CN2)O
+Valproic Acid,D014635,99-66-1,"Epilepsy, Reflex",MESH:D020195,therapeutic,21112825|23891468|3092003,CCCC(CCC)C(=O)O
+Doxycycline,D004318,564-25-0,Aortic Rupture,MESH:D001019,therapeutic,18178469,CC1C2C(C3C(C(=O)C(=C(C3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O
+abamectin,C048324,71751-41-2,"Intestinal Diseases, Parasitic",MESH:D007411,therapeutic,7604518,CCC(C)C1C(C=CC2(O1)CC3CC(O2)CC=C(C(C(C=CC=C4COC5C4(C(C=C(C5O)C)C(=O)O3)O)C)OC6CC(C(C(O6)C)OC7CC(C(C(O7)C)O)OC)OC)C)C.CC1C=CC=C2COC3C2(C(C=C(C3O)C)C(=O)OC4CC(CC=C(C1OC5CC(C(C(O5)C)OC6CC(C(C(O6)C)O)OC)OC)C)OC7(C4)C=CC(C(O7)C(C)C)C)O
+Benzoyl Peroxide,D001585,94-36-0,Pressure Ulcer,MESH:D003668,therapeutic,6833534,C1=CC=C(C=C1)C(=O)OOC(=O)C2=CC=CC=C2
+Famciclovir,D000077595,104227-87-4,Herpes Zoster,MESH:D006562,therapeutic,15181487|18380715|18628445,CC(=O)OCC(CCN1C=NC2=CN=C(N=C21)N)COC(=O)C
+sodium peroxyborate,C014189,13517-20-9,Tooth Discoloration,MESH:D014075,therapeutic,1856308,B(O)(O)O[O-].O.O.O.[Na+]
+tetramethylpyrazine,C017953,1124-11-4,Kidney Cortex Necrosis,MESH:D007673,therapeutic,18842672,CC1=C(N=C(C(=N1)C)C)C
+Nitrofurazone,D009583,59-87-0,Seminoma,MESH:D018239,therapeutic,4998032,C1=C(OC(=C1)[N+](=O)[O-])C=NNC(=O)N
+alcoholic prolamine solution,C020481,91196-33-7,"Bone Cysts, Aneurysmal",MESH:D017824,therapeutic,15205161|15215542,
+Trimethoprim,D014295,738-70-5,Pyuria,MESH:D011776,therapeutic,3502034,COC1=CC(=CC(=C1OC)OC)CC2=CN=C(N=C2N)N
+Cysteamine,D003543,60-23-1,Cystinosis,MESH:D003554,therapeutic,22532830|23651769,C(CS)N
+Pimozide,D010868,2062-78-4,Hypochondriasis,MESH:D006998,therapeutic,6175138,C1CN(CCC1N2C3=CC=CC=C3NC2=O)CCCC(C4=CC=C(C=C4)F)C5=CC=C(C=C5)F
+4-phenylbutyric acid,C075773,1821-12-1,"Heart Rupture, Post-Infarction",MESH:D006342,therapeutic,25450231,C1=CC=C(C=C1)CCCC(=O)O
+alinidine,C022192,33178-86-8,"Tachycardia, Sinus",MESH:D013616,therapeutic,17165313,C=CCN(C1=C(C=CC=C1Cl)Cl)C2=NCCN2
+Labetalol,D007741,36894-69-6,"Intracranial Hemorrhage, Hypertensive",MESH:D020299,therapeutic,11927791,CC(CCC1=CC=CC=C1)NCC(C2=CC(=C(C=C2)O)C(=O)N)O
+Calcium Carbonate,D002119,471-34-1,Hyperphosphatemia,MESH:D054559,therapeutic,2027271,C(=O)([O-])[O-].[Ca+2]
+salmon calcitonin,C028815,47931-85-1,Osteitis Deformans,MESH:D010001,therapeutic,1933580,CC(C)CC1C(=O)NC(C(=O)NC(C(=O)NC(CSSCC(C(=O)NC(C(=O)NC(C(=O)N1)CC(=O)N)CO)N)C(=O)NC(C(C)C)C(=O)NC(CC(C)C)C(=O)NCC(=O)NC(CCCCN)C(=O)NC(CC(C)C)C(=O)NC(CO)C(=O)NC(CCC(=O)N)C(=O)NC(CCC(=O)O)C(=O)NC(CC(C)C)C(=O)NC(CC2=CN=CN2)C(=O)NC(CCCCN)C(=O)NC(CC(C)C)C(=O)NC(CCC(=O)N)C(=O)NC(C(C)O)C(=O)NC(CC3=CC=C(C=C3)O)C(=O)N4CCCC4C(=O)NC(CCCNC(=N)N)C(=O)NC(C(C)O)C(=O)NC(CC(=O)N)C(=O)NC(C(C)O)C(=O)NCC(=O)NC(CO)C(=O)NCC(=O)NC(C(C)O)C(=O)N5CCCC5C(=O)N)C(C)O)CO
+Thiabendazole,D013827,148-79-8,Chromoblastomycosis,MESH:D002862,therapeutic,5120175,C1=CC=C2C(=C1)NC(=N2)C3=CSC=N3
+Camptothecin,D002166,7689/3/4,Gliosarcoma,MESH:D018316,therapeutic,15197484,
+cupric chloride,C029892,7447-39-4,Hypopigmentation,MESH:D017496,therapeutic,17890024,Cl[Cu]Cl
+Uridine,D014529,58-96-8,Mitochondrial encephalopathy,MESH:C538525,therapeutic,20032772,C1=CN(C(=O)NC1=O)C2C(C(C(O2)CO)O)O
+Phenazopyridine,D010621,94-78-0,Cystocele,MESH:D052858,therapeutic,5410400,C1=CC=C(C=C1)N=NC2=C(N=C(C=C2)N)N
+Aminophylline,D000628,317-34-0,Delayed Emergence from Anesthesia,MESH:D055191,therapeutic,18306023,CN1C2=C(C(=O)N(C1=O)C)NC=N2.CN1C2=C(C(=O)N(C1=O)C)NC=N2.C(CN)N
+yakuchinone-A,C042566,78954-23-1,Anisakiasis,MESH:D017129,therapeutic,24070160,COC1=C(C=CC(=C1)CCC(=O)CCCCC2=CC=CC=C2)O
+Lamotrigine,D000077213,84057-84-1,Perceptual Disorders,MESH:D010468,therapeutic,11806303,C1=CC(=C(C(=C1)Cl)Cl)C2=C(N=C(N=N2)N)N
+Dexmedetomidine,D020927,113775-47-6,Trauma and Stressor Related Disorders,MESH:D000068099,therapeutic,35527005,CC1=C(C(=CC=C1)C(C)C2=CN=CN2)C
+Amikacin,D000583,37517-28-5,"Hearing Loss, High-Frequency",MESH:D006316,therapeutic,7064947,C1C(C(C(C(C1NC(=O)C(CCN)O)OC2C(C(C(C(O2)CO)O)N)O)O)OC3C(C(C(C(O3)CN)O)O)O)N
+acetamide,C030686,60-35-5,Plant Poisoning,MESH:D010939,therapeutic,8197705,CC(=O)N
+Paramethasone,D010248,53-33-8,Synovial Cyst,MESH:D013581,therapeutic,15989860,CC1CC2C3CC(C4=CC(=O)C=CC4(C3C(CC2(C1(C(=O)CO)O)C)O)C)F
+Trichloroacetic Acid,D014238,1976/3/9,Lentigo,MESH:D007911,therapeutic,8601654,
+Cortisone,D003348,1953/6/5,Ventricular Outflow Obstruction,MESH:D014694,therapeutic,20014201,
+Simendan,D000077464,131741-08-7,Critical Illness,MESH:D016638,therapeutic,15675206,CC1CC(=O)NN=C1C2=CC=C(C=C2)NN=C(C#N)C#N
+Tubocurarine,D014403,57-95-4,Myotonia,MESH:D009222,therapeutic,5477651,CN1CCC2=CC(=C3C=C2C1CC4=CC=C(C=C4)OC5=C6C(CC7=CC(=C(C=C7)O)O3)[N+](CCC6=CC(=C5O)OC)(C)C)OC
+Dacarbazine,D003606,4342/3/4,"Desmoid disease, hereditary",MESH:C535944,therapeutic,9221855,
+Cyproterone,D003534,2098-66-0,Familial Testotoxicosis,MESH:C536961,therapeutic,19209621,CC(=O)C1(CCC2C1(CCC3C2C=C(C4=CC(=O)C5CC5C34C)Cl)C)O
+Diphenhydramine,D004155,58-73-1,Athetosis,MESH:D001264,therapeutic,4144147,CN(C)CCOC(C1=CC=CC=C1)C2=CC=CC=C2
+Dimenhydrinate,D004111,523-87-5,Brugada Syndrome,MESH:D053840,therapeutic,11699532,CN1C2=C(C(=O)N(C1=O)C)NC(=N2)Cl.CN(C)CCOC(C1=CC=CC=C1)C2=CC=CC=C2
+Potassium Citrate,D019357,6100/5/6,Nephrolithiasis,MESH:D053040,therapeutic,11475849,
+Propafenone,D011405,54063-53-5,Pre-Excitation Syndromes,MESH:D011226,therapeutic,1361174,CCCNCC(COC1=CC=CC=C1C(=O)CCC2=CC=CC=C2)O
+Timolol,D013999,26839-75-8,Exfoliation Syndrome,MESH:D017889,therapeutic,15002024|3321877,CC(C)(C)NCC(COC1=NSN=C1N2CCOCC2)O
+tanshinone,C021751,568-73-0,Silicosis,MESH:D012829,therapeutic,32097614,CC1=C2C=CC3=C(C2=CC=C1)C(=O)C(=O)C4=C3OC=C4C
+Tobramycin,D014031,32986-56-4,Blepharitis,MESH:D001762,therapeutic,3317953,C1C(C(C(C(C1N)OC2C(C(C(C(O2)CO)O)N)O)O)OC3C(CC(C(O3)CN)O)N)N
+Tretinoin,D014212,302-79-4,Choriocarcinoma,MESH:D002822,therapeutic,16461808,CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CC(=O)O)C)C
+Lorazepam,D008140,846-49-1,Alcohol Withdrawal Delirium,MESH:D000430,therapeutic,4075534,C1=CC=C(C(=C1)C2=NC(C(=O)NC3=C2C=C(C=C3)Cl)O)Cl
+Epoprostenol,D011464,35121-78-9,"Heart Septal Defects, Atrial",MESH:D006344,therapeutic,15797757,CCCCCC(C=CC1C(CC2C1CC(=CCCCC(=O)O)O2)O)O
+Quinine,D011803,130-95-0,"Malaria, Cerebral",MESH:D016779,therapeutic,8644976,COC1=CC2=C(C=CN=C2C=C1)C(C3CC4CCN3CC4C=C)O
+coumarin,C030123,91-64-5,Venous Insufficiency,MESH:D014689,therapeutic,12708602,C1=CC=C2C(=C1)C=CC(=O)O2
+Quinidine,D011802,56-54-2,Short QT Syndrome 1,MESH:C566506,therapeutic,29574456,COC1=CC2=C(C=CN=C2C=C1)C(C3CC4CCN3CC4C=C)O
+Donepezil,D000077265,120011-70-3,"Heart Rupture, Post-Infarction",MESH:D006342,therapeutic,21750701,COC1=C(C=C2C(=C1)CC(C2=O)CC3CCN(CC3)CC4=CC=CC=C4)OC.Cl
+Sodium Tetradecyl Sulfate,D012981,1191-50-0,Lymphangioma,MESH:D008202,therapeutic,17625033,CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]
+Lamivudine,D019259,134678-17-4,Esophageal and Gastric Varices,MESH:D004932,therapeutic,17539992,C1C(OC(S1)CO)N2C=CC(=NC2=O)N
+Flumazenil,D005442,78755-81-4,Snoring,MESH:D012913,therapeutic,10536545,CCOC(=O)C1=C2CN(C(=O)C3=C(N2C=N1)C=CC(=C3)F)C
+Chlordiazepoxide,D002707,58-25-3,Alcohol Withdrawal Delirium,MESH:D000430,therapeutic,7220787,CN=C1CN(C(=C2C=C(C=CC2=N1)Cl)C3=CC=CC=C3)O
+Glutathione,D005978,70-18-8,"Abnormalities, Severe Teratoid",MESH:D009008,therapeutic,20566340,C(CC(=O)NC(CS)C(=O)NCC(=O)O)C(C(=O)O)N
+Margarine,D008383,8029-82-1,Infant Nutrition Disorders,MESH:D007228,therapeutic,12168687,
+Cefadroxil,D002434,50370-12-2,Salpingitis,MESH:D012488,therapeutic,6124751,CC1=C(N2C(C(C2=O)NC(=O)C(C3=CC=C(C=C3)O)N)SC1)C(=O)O
+Latanoprost,D000077338,130209-82-4,Exfoliation Syndrome,MESH:D017889,therapeutic,15002024,CC(C)OC(=O)CCCC=CCC1C(CC(C1CCC(CCC2=CC=CC=C2)O)O)O
+Mitomycin,D016685,1950/7/7,Corneal dystrophy Avellino type,MESH:C535474,therapeutic,18615204,
+Dactinomycin,D003609,50-76-0,Osteitis Deformans,MESH:D010001,therapeutic,5101343,CC1C(C(=O)NC(C(=O)N2CCCC2C(=O)N(CC(=O)N(C(C(=O)O1)C(C)C)C)C)C(C)C)NC(=O)C3=C4C(=C(C=C3)C)OC5=C(C(=O)C(=C(C5=N4)C(=O)NC6C(OC(=O)C(N(C(=O)CN(C(=O)C7CCCN7C(=O)C(NC6=O)C(C)C)C)C)C(C)C)C)N)C
+triphenyl phosphate,C005445,115-86-6,Digestive System Diseases,MESH:D004066,therapeutic,31229880,C1=CC=C(C=C1)OP(=O)(OC2=CC=CC=C2)OC3=CC=CC=C3
+sultamicillin,C035444,76497-13-7,"Bone Diseases, Infectious",MESH:D001850,therapeutic,2686918,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)N)C(=O)OCOC(=O)C4C(S(=O)(=O)C5N4C(=O)C5)(C)C)C
+Hydroxychloroquine,D006886,118-42-3,Connective Tissue Diseases,MESH:D003240,therapeutic,16804295|19500079|19560616|20051753|7055472,CCN(CCCC(C)NC1=C2C=CC(=CC2=NC=C1)Cl)CCO
+Methysergide,D008784,361-37-5,Hyperemesis Gravidarum,MESH:D006939,therapeutic,4741813,CCC(CO)NC(=O)C1CN(C2CC3=CN(C4=CC=CC(=C34)C2=C1)C)C
+Fast Green FCF,C007704,2353-45-9,Postoperative Cognitive Complications,MESH:D000079690,therapeutic,37301120,CCN(CC1=CC(=CC=C1)S(=O)(=O)[O-])C2=CC=C(C=C2)C(=C3C=CC(=[N+](CC)CC4=CC(=CC=C4)S(=O)(=O)[O-])C=C3)C5=C(C=C(C=C5)O)S(=O)(=O)[O-].[Na+].[Na+]
+Hydroxyzine,D006919,68-88-2,"INTELLECTUAL DEVELOPMENTAL DISORDER, AUTOSOMAL RECESSIVE 51",OMIM:616739,therapeutic,33310825,C1CN(CCN1CCOCCO)C(C2=CC=CC=C2)C3=CC=C(C=C3)Cl
+gimeracil,C104201,103766-25-2,Duodenal Neoplasms,MESH:D004379,therapeutic,12044515,C1=C(C(=CNC1=O)Cl)O
+Propylthiouracil,D011441,51-52-5,"Goiter, Nodular",MESH:D006044,therapeutic,16425441,CCCC1=CC(=O)NC(=S)N1
+Vancomycin,D014640,1404-90-6,"Bone Diseases, Infectious",MESH:D001850,therapeutic,18334494,CC1C(C(CC(O1)OC2C(C(C(OC2OC3=C4C=C5C=C3OC6=C(C=C(C=C6)C(C(C(=O)NC(C(=O)NC5C(=O)NC7C8=CC(=C(C=C8)O)C9=C(C=C(C=C9O)O)C(NC(=O)C(C(C1=CC(=C(O4)C=C1)Cl)O)NC7=O)C(=O)O)CC(=O)N)NC(=O)C(CC(C)C)NC)O)Cl)CO)O)O)(C)N)O
+Anethole Trithione,D000781,532-11-6,"Liver Diseases, Parasitic",MESH:D008109,therapeutic,3005948,COC1=CC=C(C=C1)C2=CC(=S)SS2
+Dinoprostone,D015232,363-24-6,"Pregnancy, Prolonged",MESH:D011273,therapeutic,17877293|19467806|21043369|4135526,CCCCCC(C=CC1C(CC(=O)C1CC=CCCCC(=O)O)O)O
+platycodin D,C108953,58479-68-8,"Pneumonia, Mycoplasma",MESH:D011019,therapeutic,28073091,CC1C(C(C(C(O1)OC2C(C(COC2OC(=O)C34CCC(CC3C5=CCC6C(C5(CC4O)C)(CCC7C6(CC(C(C7(CO)CO)OC8C(C(C(C(O8)CO)O)O)O)O)C)C)(C)C)O)O)O)O)OC9C(C(C(CO9)O)OC1C(C(CO1)(CO)O)O)O
+Melitten,D008555,20449-79-0,Mycoplasma Infections,MESH:D009175,therapeutic,15158186|16246304|18457054,CCC(C)C(C(=O)NCC(=O)NC(C)C(=O)NC(C(C)C)C(=O)NC(CC(C)C)C(=O)NC(CCCCN)C(=O)NC(C(C)C)C(=O)NC(CC(C)C)C(=O)NC(C(C)O)C(=O)NC(C(C)O)C(=O)NCC(=O)NC(CC(C)C)C(=O)N1CCCC1C(=O)NC(C)C(=O)NC(CC(C)C)C(=O)NC(C(C)CC)C(=O)NC(CO)C(=O)NC(CC2=CNC3=CC=CC=C32)C(=O)NC(C(C)CC)C(=O)NC(CCCCN)C(=O)NC(CCCNC(=N)N)C(=O)NC(CCCCN)C(=O)NC(CCCNC(=N)N)C(=O)NC(CCC(=O)N)C(=O)NC(CCC(=O)N)C(=O)N)NC(=O)CN
+Methazolamide,D008704,554-57-4,"Glaucoma, Angle-Closure",MESH:D015812,therapeutic,7196210,CC(=O)N=C1N(N=C(S1)S(=O)(=O)N)C
+Methimazole,D008713,60-56-0,"Nails, Malformed",MESH:D009264,therapeutic,11038449,CN1C=CNC1=S
+Calcium,D002118,7440-70-2,Nephrolithiasis,MESH:D053040,therapeutic,26196949,[Ca]
+Cyclophosphamide,D003520,50-18-0,Gliosarcoma,MESH:D018316,therapeutic,11389073|9766669,C1CNP(=O)(OC1)N(CCCl)CCCl
+Idarubicin,D015255,58957-92-9,"Leukemia, Radiation-Induced",MESH:D007953,therapeutic,7858489,CC1C(C(CC(O1)OC2CC(CC3=C2C(=C4C(=C3O)C(=O)C5=CC=CC=C5C4=O)O)(C(=O)C)O)N)O
+Zonisamide,D000078305,68291-97-4,"Myoclonic Epilepsies, Progressive",MESH:D020191,therapeutic,9477142,C1=CC=C2C(=C1)C(=NO2)CS(=O)(=O)N
+Acenocoumarol,D000074,152-72-7,Rheumatic Heart Disease,MESH:D012214,therapeutic,10878885,CC(=O)CC(C1=CC=C(C=C1)[N+](=O)[O-])C2=C(C3=CC=CC=C3OC2=O)O
+Piperacillin,D010878,61477-96-1,Bordetella Infections,MESH:D001885,therapeutic,9755831,CCN1CCN(C(=O)C1=O)C(=O)NC(C2=CC=CC=C2)C(=O)NC3C4N(C3=O)C(C(S4)(C)C)C(=O)O
+Rifabutin,D017828,72559-06-9,Mycobacterium avium-intracellulare Infection,MESH:D015270,therapeutic,11310523,CC1C=CC=C(C(=O)NC2=C(C3=C(C4=C(C(=C3O)C)OC(C4=O)(OC=CC(C(C(C(C(C(C1O)C)O)C)OC(=O)C)C)OC)C)C5=NC6(CCN(CC6)CC(C)C)N=C25)O)C
+Estradiol,D004958,50-28-2,Dysuria,MESH:D053159,therapeutic,10340283,CC12CCC3C(C1CCC2O)CCC4=C3C=CC(=C4)O
+Duloxetine Hydrochloride,D000068736,136434-34-9,"Urinary Incontinence, Stress",MESH:D014550,therapeutic,17121211,CNCCC(C1=CC=CS1)OC2=CC=CC3=CC=CC=C32.Cl
+Folic Acid,D005492,59-30-3,Ageusia,MESH:D000370,therapeutic,3214955,C1=CC(=CC=C1C(=O)NC(CCC(=O)O)C(=O)O)NCC2=CN=C3C(=N2)C(=O)NC(=N3)N
+acetophenazine,C100162,2751-68-0,Neurotic Disorders,MESH:D009497,therapeutic,13883575,CC(=O)C1=CC2=C(C=C1)SC3=CC=CC=C3N2CCCN4CCN(CC4)CCO
+Nitric Oxide,D009569,10102-43-9,Fetal Hypoxia,MESH:D005311,therapeutic,11988250,[N]=O
+Clozapine,D003024,5786-21-0,Paraphilic Disorders,MESH:D010262,therapeutic,9613761,CN1CCN(CC1)C2=NC3=C(C=CC(=C3)Cl)NC4=CC=CC=C42
+Chloramphenicol,D002701,56-75-7,Typhoid Fever,MESH:D014435,therapeutic,3289662|4938432,C1=CC(=CC=C1C(C(CO)NC(=O)C(Cl)Cl)O)[N+](=O)[O-]
+Metoprolol,D008790,37350-58-6,Digestive System Diseases,MESH:D004066,therapeutic,19148988,CC(C)NCC(COC1=CC=C(C=C1)CCOC)O
+tiemonium methylsulfate,C020526,6504-57-0,"Genital Diseases, Female",MESH:D005831,therapeutic,492591,C[N+]1(CCOCC1)CCC(C2=CC=CC=C2)(C3=CC=CS3)O.COS(=O)(=O)[O-]
+"fanasil, pyrimethamine drug combination",C001205,37338-39-9,"Pregnancy Complications, Parasitic",MESH:D015597,therapeutic,17617910,CCC1=C(C(=NC(=N1)N)N)C2=CC=C(C=C2)Cl.COC1=C(N=CN=C1OC)NS(=O)(=O)C2=CC=C(C=C2)N
+Ubiquinone Q2,C025204,7704/4/3,Mitochondrial Encephalomyopathies,MESH:D017237,therapeutic,18058625,
+Metyrapone,D008797,54-36-4,"Mineralocorticoid Excess Syndrome, Apparent",MESH:D043204,therapeutic,15521956,CC(C)(C1=CN=CC=C1)C(=O)C2=CN=CC=C2
+Vecuronium Bromide,D014673,50700-72-6,Trismus,MESH:D014313,therapeutic,17157700,CC(=O)OC1CC2CCC3C(C2(CC1N4CCCCC4)C)CCC5(C3CC(C5OC(=O)C)[N+]6(CCCCC6)C)C.[Br-]
+intetrix,C037666,87453-65-4,Diverticulum,MESH:D004240,therapeutic,6132067,CC1=C2C=CC=NC2=C(C=C1)O.CC1=CC(=C(C2=C1C=CC=N2)O)Br
+Ifosfamide,D007069,3778-73-2,Neurilemmoma,MESH:D009442,therapeutic,2567921,C1CN(P(=O)(OC1)NCCCl)CCCl
+ICI 118551,C026777,72795-19-8,"Tachycardia, Sinus",MESH:D013616,therapeutic,20406625,CC1=C2CCCC2=C(C=C1)OCC(C(C)NC(C)C)O
+Chlorpromazine,D002746,50-53-3,Athetosis,MESH:D001264,therapeutic,20686158,CN(C)CCCN1C2=CC=CC=C2SC3=C1C=C(C=C3)Cl
+Mefenamic Acid,D008528,61-68-7,Salpingitis,MESH:D012488,therapeutic,6124751,CC1=C(C(=CC=C1)NC2=CC=CC=C2C(=O)O)C
+Etretinate,D005050,54350-48-0,Darier Disease,MESH:D007644,therapeutic,6138537,CCOC(=O)C=C(C)C=CC=C(C)C=CC1=C(C(=C(C=C1C)OC)C)C
+isosorbide-5-mononitrate,C030397,16051-77-7,Esophageal and Gastric Varices,MESH:D004932,therapeutic,17098669,C1C(C2C(O1)C(CO2)O[N+](=O)[O-])O
+Doxorubicin,D004317,23214-92-8,"Desmoid disease, hereditary",MESH:C535944,therapeutic,9221855,CC1C(C(CC(O1)OC2CC(CC3=C2C(=C4C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O
+"3,4-dihydroxybenzohydroxamic acid",C035419,69839-83-4,Gliosarcoma,MESH:D018316,therapeutic,15133626,C1=CC(=C(C=C1C(=O)NO)O)O
+Cimetidine,D002927,51481-61-9,Anuria,MESH:D001002,therapeutic,552491,CC1=C(N=CN1)CSCCNC(=NC)NC#N
+carmofur,C017367,61422-45-5,Granulosa cell tumor of the ovary,MESH:C537296,therapeutic,3379758,CCCCCCNC(=O)N1C=C(C(=O)NC1=O)F
+troxerutin,C005865,7085-55-4,Venous Insufficiency,MESH:D014689,therapeutic,12708602,CC1C(C(C(C(O1)OCC2C(C(C(C(O2)OC3=C(OC4=CC(=CC(=C4C3=O)O)OCCO)C5=CC(=C(C=C5)OCCO)OCCO)O)O)O)O)O)O
+Decitabine,D000077209,2353-33-5,Endocrine Gland Neoplasms,MESH:D004701,therapeutic,19294695,C1C(C(OC1N2C=NC(=NC2=O)N)CO)O
+Potassium,D011188,7440/9/7,Water-Electrolyte Imbalance,MESH:D014883,therapeutic,7696938,
+Citalopram,D015283,59729-33-8,Adjustment Disorders,MESH:D000275,therapeutic,12006908,CN(C)CCCC1(C2=C(CO1)C=C(C=C2)C#N)C3=CC=C(C=C3)F
+Dizocilpine Maleate,D016291,77086-22-7,"Trauma, Nervous System",MESH:D020196,therapeutic,22722016,CC12C3=CC=CC=C3CC(N1)C4=CC=CC=C24.C(=CC(=O)O)C(=O)O
+Vitamin B 6,D025101,8059-24-3,"Brain Damage, Chronic",MESH:D001925,therapeutic,23690582,CC1=C(C(=NC=C1COP(=O)([O-])[O-])C)O
+Magnesium Sulfate,D008278,7487-88-9,"Anemia, Hypochromic Microcytic, With Iron Overload",MESH:C567144,therapeutic,22561110,[O-]S(=O)(=O)[O-].[Mg+2]
+Cladribine,D017338,4291-63-8,"Leukemia, Hairy Cell",MESH:D007943,therapeutic,10792402|11342351|12181031|15561348|21679466|7911736|7948311|9322907,C1C(C(OC1N2C=NC3=C(N=C(N=C32)Cl)N)CO)O
+Netilmicin,D009428,56391-56-1,Mediastinitis,MESH:D008480,therapeutic,711647,CCNC1CC(C(C(C1OC2C(C(C(CO2)(C)O)NC)O)O)OC3C(CC=C(O3)CN)N)N
+Carboplatin,D016190,41575-94-4,"Desmoid disease, hereditary",MESH:C535944,therapeutic,9221855,C1CC(C1)(C(=O)[O-])C(=O)[O-].N.N.[Pt+2]
+Alprostadil,D000527,745-65-3,"Impotence, Vasculogenic",MESH:D018783,therapeutic,11248634|1719248|2038782,CCCCCC(C=CC1C(CC(=O)C1CCCCCCC(=O)O)O)O
+anisodamine,C003922,55869-99-3,Eclampsia,MESH:D004461,therapeutic,12812833,CN1C2CC(CC1C(C2)O)OC(=O)C(CO)C3=CC=CC=C3
+Dobutamine,D004280,34368-04-2,Asphyxia Neonatorum,MESH:D001238,therapeutic,3202670,CC(CCC1=CC=C(C=C1)O)NCCC2=CC(=C(C=C2)O)O
+Deamino Arginine Vasopressin,D003894,16679-58-6,"Diabetes Insipidus, Neurogenic",MESH:D020790,therapeutic,1837767,C1CC(N(C1)C(=O)C2CSSCCC(=O)NC(C(=O)NC(C(=O)NC(C(=O)NC(C(=O)N2)CC(=O)N)CCC(=O)N)CC3=CC=CC=C3)CC4=CC=C(C=C4)O)C(=O)NC(CCCN=C(N)N)C(=O)NCC(=O)N
+oxantel pamoate,C037225,68813-55-8,Hookworm Infections,MESH:D006725,therapeutic,30007544,CN1CCCN=C1C=CC2=CC(=CC=C2)O.C1=CC=C2C(=C1)C=C(C(=C2CC3=C(C(=CC4=CC=CC=C43)C(=O)O)O)O)C(=O)O
+Isoproterenol,D007545,7683-59-2,Adams-Stokes Syndrome,MESH:D000219,therapeutic,5639626|6028741,CC(C)NCC(C1=CC(=C(C=C1)O)O)O
+gingerol,C007845,1391-73-7,Keratosis,MESH:D007642,therapeutic,33347680,CCCCCC(CC(=O)CCC1=CC(=C(C=C1)O)OC)O
+Carbon Dioxide,D002245,124-38-9,Hypocapnia,MESH:D016857,therapeutic,3098138,C(=O)=O
+Phenylpropanolamine,D010665,14838-15-4,"Urinary Incontinence, Stress",MESH:D014550,therapeutic,3310369,CC(C(C1=CC=CC=C1)O)N
+Natamycin,D010866,7681-93-8,Chromoblastomycosis,MESH:D002862,therapeutic,15905955,CC1CC=CC=CC=CC=CC(CC2C(C(CC(O2)(CC(CC3C(O3)C=CC(=O)O1)O)O)O)C(=O)O)OC4C(C(C(C(O4)C)O)N)O
+Neomycin,D009355,1404-04-2,Empyema,MESH:D004653,therapeutic,7356805,C1C(C(C(C(C1N)OC2C(C(C(C(O2)CN)O)O)N)OC3C(C(C(O3)CO)OC4C(C(C(C(O4)CN)O)O)N)O)O)N
+Phentolamine,D010646,50-60-2,"Impotence, Vasculogenic",MESH:D018783,therapeutic,1719248,CC1=CC=C(C=C1)N(CC2=NCCN2)C3=CC(=CC=C3)O
+prothrombin complex concentrates,C025667,37224-63-8,"Hematoma, Subdural",MESH:D006408,therapeutic,20514955,
+Thiopental,D013874,76-75-5,Mycoplasma Infections,MESH:D009175,therapeutic,10773494,CCCC(C)C1(C(=O)NC(=S)NC1=O)CC
+Metaproterenol,D009921,586-06-1,Adams-Stokes Syndrome,MESH:D000219,therapeutic,5639626,CC(C)NCC(C1=CC(=CC(=C1)O)O)O
+Dextrans,D003911,9004-54-0,Retinal Artery Occlusion,MESH:D015356,therapeutic,6112544,
+Dopamine,D004298,51-61-6,Persistent Fetal Circulation Syndrome,MESH:D010547,therapeutic,6646141,C1=CC(=C(C=C1CCN)O)O
+Propranolol,D011433,525-66-6,Alcohol Withdrawal Delirium,MESH:D000430,therapeutic,6122874,CC(C)NCC(COC1=CC=CC2=CC=CC=C21)O
+Naloxone,D009270,465-65-6,Diplopia,MESH:D004172,therapeutic,1990925,C=CCN1CCC23C4C(=O)CCC2(C1CC5=C3C(=C(C=C5)O)O4)O
+magnolol,C005498,528-43-8,Pulmonary Arterial Hypertension,MESH:D000081029,therapeutic,30466619,C=CCC1=CC(=C(C=C1)O)C2=C(C=CC(=C2)CC=C)O
+Medroxyprogesterone Acetate,D017258,71-58-9,Lymphangioleiomyomatosis,MESH:D018192,therapeutic,17586005,CC1CC2C(CCC3(C2CCC3(C(=O)C)OC(=O)C)C)C4(C1=CC(=O)CC4)C
